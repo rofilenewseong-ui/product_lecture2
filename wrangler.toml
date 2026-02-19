@@ -1,0 +1,11 @@
+name = "hologram-pet"
+main = ".open-next/worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+assets = { directory = ".open-next/assets", binding = "ASSETS" }
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hologram-pet-db"
+database_id = "88c481cc-6eb7-4143-93bb-180679039ab0"

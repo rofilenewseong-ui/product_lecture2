@@ -62,7 +62,7 @@ export default function PetRegisterForm() {
       if (personality.trim()) formData.append("personality", personality.trim());
 
       const res = await fetch("/api/pets", { method: "POST", body: formData });
-      const data = await res.json();
+      const data = (await res.json()) as { error?: string };
 
       if (!res.ok) {
         setError(data.error || "등록에 실패했습니다.");
