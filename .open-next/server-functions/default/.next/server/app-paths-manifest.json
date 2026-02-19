@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/pets/[petId]/route": "app/api/pets/[petId]/route.js",
+  "/api/pets/route": "app/api/pets/route.js",
+  "/manifest.webmanifest/route": "app/manifest.webmanifest/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/(protected)/expert/[chatId]/page": "app/(protected)/expert/[chatId]/page.js",
+  "/(fullscreen)/hologram/[petId]/page": "app/(fullscreen)/hologram/[petId]/page.js",
+  "/(protected)/pet/[petId]/page": "app/(protected)/pet/[petId]/page.js",
+  "/(protected)/home/page": "app/(protected)/home/page.js",
+  "/(protected)/expert/page": "app/(protected)/expert/page.js",
+  "/(protected)/settings/page": "app/(protected)/settings/page.js",
+  "/(protected)/pet/register/page": "app/(protected)/pet/register/page.js",
+  "/(protected)/messenger/[petId]/page": "app/(protected)/messenger/[petId]/page.js",
+  "/(protected)/wallet/page": "app/(protected)/wallet/page.js"
+}

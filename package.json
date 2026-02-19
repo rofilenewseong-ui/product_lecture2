@@ -5,9 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "cf:build": "npx opennextjs-cloudflare build --dangerouslyUseUnsupportedNextVersion",
-    "cf:deploy": "npx opennextjs-cloudflare deploy",
-    "cf:preview": "npx opennextjs-cloudflare preview",
+    "pages:build": "npx opennextjs-cloudflare build --dangerouslyUseUnsupportedNextVersion",
+    "pages:deploy": "npx wrangler pages deploy",
+    "pages:preview": "npx wrangler pages dev",
     "start": "next start",
     "lint": "next lint"
   },
